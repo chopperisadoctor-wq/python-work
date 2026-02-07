@@ -1,0 +1,1 @@
+print(len("Data Science 101"))
